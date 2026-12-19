@@ -2,7 +2,7 @@
   "status": "success",
   "data": {
     "meta": {
-      "scraped_at": "2026-12-18 09:20:14"
+      "scraped_at": "2026-12-19 08:59:31"
     },
     "sections": {
       "Latest_Updates": [
@@ -159,78 +159,6 @@
           {
             "title": "Academic Calendar 2018-19",
             "url": "https://www.subodhpgcollege.com/pdf/Academic-Calendar-2018-19.pdf"
-          },
-          {
-            "title": "June 2025",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_June_2025.pdf"
-          },
-          {
-            "title": "October 2024",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_October-2024.pdf"
-          },
-          {
-            "title": "November 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_Nov_2023.pdf"
-          },
-          {
-            "title": "April 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_April 2023.pdf"
-          },
-          {
-            "title": "October 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-October-2022.pdf"
-          },
-          {
-            "title": "March 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Subodh-Newsletter-March-2022.pdf"
-          },
-          {
-            "title": "September 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-September2021.pdf"
-          },
-          {
-            "title": "March 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-March-2021.pdf"
-          },
-          {
-            "title": "July 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter July 2020.pdf"
-          },
-          {
-            "title": "February 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Feb-2020.pdf"
-          },
-          {
-            "title": "October 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Oct-2019.pdf"
-          },
-          {
-            "title": "April 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2019.pdf"
-          },
-          {
-            "title": "January 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJanuaryl2019.pdf"
-          },
-          {
-            "title": "October 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterOctoberl2018.pdf"
-          },
-          {
-            "title": "April 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2018.pdf"
-          },
-          {
-            "title": "january 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJan2018.pdf"
-          },
-          {
-            "title": "September 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterSept2017.pdf"
-          },
-          {
-            "title": "March 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterMarch2017.pdf"
           },
           {
             "title": "October 2021",
@@ -479,8 +407,8 @@
             "url": "https://www.subodhpgcollege.com/"
           },
           {
-            "title": "Subodh News Letter",
-            "url": "https://www.subodhpgcollege.com/"
+            "title": "Subodh Newsletters",
+            "url": "https://www.subodhpgcollege.com/subodh_newsletter"
           },
           {
             "title": "Subodh Times",
@@ -790,78 +718,6 @@
           {
             "title": "Academic Calendar 2018-19",
             "url": "https://www.subodhpgcollege.com/pdf/Academic-Calendar-2018-19.pdf"
-          },
-          {
-            "title": "June 2025",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_June_2025.pdf"
-          },
-          {
-            "title": "October 2024",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_October-2024.pdf"
-          },
-          {
-            "title": "November 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_Nov_2023.pdf"
-          },
-          {
-            "title": "April 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_April 2023.pdf"
-          },
-          {
-            "title": "October 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-October-2022.pdf"
-          },
-          {
-            "title": "March 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Subodh-Newsletter-March-2022.pdf"
-          },
-          {
-            "title": "September 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-September2021.pdf"
-          },
-          {
-            "title": "March 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-March-2021.pdf"
-          },
-          {
-            "title": "July 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter July 2020.pdf"
-          },
-          {
-            "title": "February 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Feb-2020.pdf"
-          },
-          {
-            "title": "October 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Oct-2019.pdf"
-          },
-          {
-            "title": "April 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2019.pdf"
-          },
-          {
-            "title": "January 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJanuaryl2019.pdf"
-          },
-          {
-            "title": "October 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterOctoberl2018.pdf"
-          },
-          {
-            "title": "April 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2018.pdf"
-          },
-          {
-            "title": "january 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJan2018.pdf"
-          },
-          {
-            "title": "September 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterSept2017.pdf"
-          },
-          {
-            "title": "March 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterMarch2017.pdf"
           },
           {
             "title": "October 2021",
@@ -1610,8 +1466,8 @@
             "url": "https://www.subodhpgcollege.com/"
           },
           {
-            "title": "Subodh News Letter",
-            "url": "https://www.subodhpgcollege.com/"
+            "title": "Subodh Newsletters",
+            "url": "https://www.subodhpgcollege.com/subodh_newsletter"
           },
           {
             "title": "Subodh Times",
@@ -1899,78 +1755,6 @@
             "url": "https://www.subodhpgcollege.com/pdf/Academic-Calendar-2018-19.pdf"
           },
           {
-            "title": "June 2025",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_June_2025.pdf"
-          },
-          {
-            "title": "October 2024",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_October-2024.pdf"
-          },
-          {
-            "title": "November 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_Nov_2023.pdf"
-          },
-          {
-            "title": "April 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_April 2023.pdf"
-          },
-          {
-            "title": "October 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-October-2022.pdf"
-          },
-          {
-            "title": "March 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Subodh-Newsletter-March-2022.pdf"
-          },
-          {
-            "title": "September 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-September2021.pdf"
-          },
-          {
-            "title": "March 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-March-2021.pdf"
-          },
-          {
-            "title": "July 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter July 2020.pdf"
-          },
-          {
-            "title": "February 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Feb-2020.pdf"
-          },
-          {
-            "title": "October 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Oct-2019.pdf"
-          },
-          {
-            "title": "April 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2019.pdf"
-          },
-          {
-            "title": "January 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJanuaryl2019.pdf"
-          },
-          {
-            "title": "October 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterOctoberl2018.pdf"
-          },
-          {
-            "title": "April 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2018.pdf"
-          },
-          {
-            "title": "january 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJan2018.pdf"
-          },
-          {
-            "title": "September 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterSept2017.pdf"
-          },
-          {
-            "title": "March 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterMarch2017.pdf"
-          },
-          {
             "title": "October 2021",
             "url": "https://www.subodhpgcollege.com/pdf/SubodhTimes/Subodh_times_October_2021.pdf"
           },
@@ -2221,8 +2005,8 @@
             "url": "https://www.subodhpgcollege.com/"
           },
           {
-            "title": "Subodh News Letter",
-            "url": "https://www.subodhpgcollege.com/"
+            "title": "Subodh Newsletters",
+            "url": "https://www.subodhpgcollege.com/subodh_newsletter"
           },
           {
             "title": "Subodh Times",
@@ -2570,78 +2354,6 @@
             "url": "https://www.subodhpgcollege.com/pdf/Academic-Calendar-2018-19.pdf"
           },
           {
-            "title": "June 2025",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_June_2025.pdf"
-          },
-          {
-            "title": "October 2024",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_October-2024.pdf"
-          },
-          {
-            "title": "November 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh_Newsletter_Nov_2023.pdf"
-          },
-          {
-            "title": "April 2023",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter_April 2023.pdf"
-          },
-          {
-            "title": "October 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-October-2022.pdf"
-          },
-          {
-            "title": "March 2022",
-            "url": "https://www.subodhpgcollege.com/pdf/Subodh-Newsletter-March-2022.pdf"
-          },
-          {
-            "title": "September 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-September2021.pdf"
-          },
-          {
-            "title": "March 2021",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-March-2021.pdf"
-          },
-          {
-            "title": "July 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh Newsletter July 2020.pdf"
-          },
-          {
-            "title": "February 2020",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Feb-2020.pdf"
-          },
-          {
-            "title": "October 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/Subodh-Newsletter-Oct-2019.pdf"
-          },
-          {
-            "title": "April 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2019.pdf"
-          },
-          {
-            "title": "January 2019",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJanuaryl2019.pdf"
-          },
-          {
-            "title": "October 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterOctoberl2018.pdf"
-          },
-          {
-            "title": "April 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterApril2018.pdf"
-          },
-          {
-            "title": "january 2018",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/SubodhNewsLetterJan2018.pdf"
-          },
-          {
-            "title": "September 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterSept2017.pdf"
-          },
-          {
-            "title": "March 2017",
-            "url": "https://www.subodhpgcollege.com/pdf/Newsletter/NewsLetterMarch2017.pdf"
-          },
-          {
             "title": "October 2021",
             "url": "https://www.subodhpgcollege.com/pdf/SubodhTimes/Subodh_times_October_2021.pdf"
           },
@@ -2880,8 +2592,8 @@
             "url": "https://www.subodhpgcollege.com/"
           },
           {
-            "title": "Subodh News Letter",
-            "url": "https://www.subodhpgcollege.com/"
+            "title": "Subodh Newsletters",
+            "url": "https://www.subodhpgcollege.com/subodh_newsletter"
           },
           {
             "title": "Subodh Times",
